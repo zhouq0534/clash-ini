@@ -99,3 +99,6 @@ pypi.org
 theaudiodb.com
 tmdb.org
 trace.moe
+
+# App update services with slow or unstable direct CDN paths
+apphousekitchen.com
