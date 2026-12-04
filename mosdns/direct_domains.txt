@@ -22,9 +22,6 @@ kp.m-team.cc
 static.m-team.cc
 m-team.io
 api.m-team.io
-zmpt.cc
-www.zmpt.cc
-img.zmpt.cc
 tracker.rousi.pro
 api.rousi.pro
 static.rousi.pro
