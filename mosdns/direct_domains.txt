@@ -25,15 +25,11 @@ api.m-team.io
 zmpt.cc
 www.zmpt.cc
 img.zmpt.cc
-rousi.pro
-www.rousi.pro
 tracker.rousi.pro
 api.rousi.pro
 static.rousi.pro
 img.rousi.pro
 kp.rousi.pro
-ptfans.cc
-www.ptfans.cc
 tracker.ptfans.cc
 api.ptfans.cc
 api2.ptfans.cc
